@@ -1,0 +1,64 @@
+PENJELASAN TENTANG "CONSISTENCY" (KONSISTENSI)
+=================================================
+
+Apa Itu Consistency?
+---------------------
+Consistency dalam desain antarmuka pengguna (UI) dan pengalaman pengguna (UX) adalah prinsip di mana elemen-elemen desain (warna, tipografi, spacing, komponen, dan interaksi) diterapkan secara seragam dan terprediksi di seluruh bagian website/aplikasi.
+
+
+Mengapa Consistency Penting untuk Proyek Ini?
+----------------------------------------------
+1. **Target Audiens (40-70 Tahun)**:
+   - Pengguna usia ini lebih nyaman dengan pola yang familiar
+   - Tidak perlu mempelajari ulang cara berinteraksi di setiap halaman
+   - Mengurangi kebingungan dan meningkatkan kepercayaan
+
+2. **Konteks Rumah Sakit Onkologi**:
+   - Pengguna (pasien dan keluarga) sedang dalam kondisi stres
+   - Desain yang konsisten memberikan rasa tenang dan dapat diandalkan
+   - Fokus dapat tertuju pada informasi penting, bukan pada memahami desain
+
+
+Contoh Consistency di Website OncoCare
+--------------------------------------
+1. **Palet Warna**:
+   - Selalu menggunakan Deep Navy (#0F172A) untuk teks dan navbar
+   - Selalu menggunakan Teal (#0D9488) untuk tombol dan aksen
+   - Tidak ada warna acak yang muncul tanpa alasan
+
+2. **Tipografi**:
+   - Semua judul section menggunakan font-bold dan ukuran yang konsisten
+   - Semua teks body menggunakan ukuran minimal 16px untuk keterbacaan
+   - Font family selalu 'Inter' (sans-serif)
+
+3. **Komponen**:
+   - Semua kartu layanan memiliki padding, border-radius, dan shadow yang sama
+   - Semua tombol memiliki ukuran, warna, dan state hover yang konsisten
+   - Navbar selalu berada di posisi tetap (sticky) di bagian atas
+
+4. **Spacing**:
+   - Setiap section memiliki padding vertical yang seragam (py-16, py-20, py-24)
+   - Grid layout selalu menggunakan gap-8 untuk kartu
+   - Tidak ada spacing yang acak atau tidak terduga
+
+
+Bagaimana DESIGN.md Membantu Menjaga Consistency?
+--------------------------------------------------
+File DESIGN.md berfungsi sebagai "buku panduan" yang:
+1. Mendokumentasikan semua aturan desain secara tertulis
+2. Memberikan referensi cepat untuk developer/desainer lain
+3. Memastikan setiap perubahan atau penambahan fitur tetap mengikuti pola yang sudah ditetapkan
+4. Mencegah "design drift" (pergeseran desain yang tidak disengaja) seiring berjalannya waktu
+
+
+Manfaat Consistency untuk Pengembangan
+---------------------------------------
+1. **Lebih Cepat**: Tidak perlu memikirkan desain baru untuk setiap komponen
+2. **Lebih Mudah Diuji**: Pola yang konsisten lebih mudah diuji untuk bugs
+3. **Lebih Mudah Dirawat**: Kode yang konsisten lebih mudah dipahami dan diupdate
+4. **Lebih Profesional**: Website terlihat lebih terpercaya dan berkualitas
+
+
+Ringkasnya: Consistency = Kenyamanan + Kepercayaan + Efisiensi
+-----------------------------------------------------------------
+Untuk website rumah sakit, konsistensi bukan hanya tentang keindahan visual, tetapi juga tentang memberikan pengalaman yang menenangkan dan dapat diandalkan bagi pengguna yang sedang membutuhkan dukungan.

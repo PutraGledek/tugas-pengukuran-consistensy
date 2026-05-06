@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "designmd": {
+      "command": "npx",
+      "args": ["designmd-mcp"],
+      "env": {
+        "DESIGNMD_API_KEY": "dk_2041678a42b81b432b01ac37c7cbda57c186532b"
+      }
+    }
+  }
+}
